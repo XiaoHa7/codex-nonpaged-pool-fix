@@ -1,4 +1,4 @@
-# Codex / ChatGPT Windows App 导致非分页缓冲池持续上涨：一次 NtFC 排查与解决记录
+# Codex / ChatGPT Windows App 触发非分页缓冲池持续上涨：一次 NtFC 排查与解决记录
 
 > 本文记录一次真实排查过程。  
 > 现象是：在 Windows 上打开并使用 Codex 后，“非分页缓冲池”持续快速上涨，严重时达到数 GB，关闭 Codex 后也不会立即释放。  
